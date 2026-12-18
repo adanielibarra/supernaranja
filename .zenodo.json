@@ -1,0 +1,40 @@
+{
+  "title": "SuperNaranja y SuperLimón: citrus area with Sentinel-2 (QGIS plugin)",
+  "upload_type": "software",
+  "description": "<p>QGIS plugin (3.28 or later) that maps citrus area with Sentinel-2 L2A. Inside a permanent-crop zone it finds evergreen cover from two seasonal composites (dry season and rains), removes patches below a minimum size, turns the rest into orchard polygons with their area and hectares per municipality, and assesses accuracy with a stratified random sample labelled by eye, giving accuracy and citrus area with its 95 % interval (Olofsson et al. 2014). The result can be handed to CitriSat for monitoring. Until validated, the output is citrus candidates, not citrus; species are not told apart. Interface in Spanish and English. No extra Python dependencies.</p>",
+  "creators": [
+    {
+      "name": "Ibarra Marinas, Daniel",
+      "affiliation": "Universidad Autónoma de Tamaulipas",
+      "orcid": "0000-0003-3683-4456"
+    },
+    {
+      "name": "Fenollar Rueda, Alejandro",
+      "affiliation": "Universidad de Alicante",
+      "orcid": "0009-0005-4229-8778"
+    },
+    {
+      "name": "Saldivar Alonso, Vicente Paul",
+      "affiliation": "Universidad Autónoma de Tamaulipas"
+    },
+    {
+      "name": "Alemán Báez, Alejandra",
+      "affiliation": "Universidad Autónoma de Tamaulipas"
+    }
+  ],
+  "license": "gpl-2.0-or-later",
+  "keywords": [
+    "QGIS",
+    "plugin",
+    "Sentinel-2",
+    "STAC",
+    "citrus",
+    "orchards",
+    "evergreen",
+    "accuracy assessment",
+    "remote sensing",
+    "Tamaulipas"
+  ],
+  "version": "0.1.0",
+  "language": "eng"
+}
