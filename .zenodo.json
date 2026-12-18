@@ -1,7 +1,7 @@
 {
   "title": "SuperNaranja y SuperLimón: citrus area with Sentinel-2 (QGIS plugin)",
   "upload_type": "software",
-  "description": "<p>QGIS plugin (3.28 or later) that maps citrus area with Sentinel-2 L2A. Inside a permanent-crop zone it finds evergreen cover from two seasonal composites (dry season and rains), removes patches below a minimum size, turns the rest into orchard polygons with their area and hectares per municipality, and assesses accuracy with a stratified random sample labelled by eye, giving accuracy and citrus area with its 95 % interval (Olofsson et al. 2014). The result can be handed to CitriSat for monitoring. Until validated, the output is citrus candidates, not citrus; species are not told apart. Interface in Spanish and English. No extra Python dependencies.</p>",
+  "description": "<p>QGIS plugin (3.28 or later) that maps citrus area with Sentinel-2 L2A. Inside a permanent-crop zone it finds evergreen cover from two seasonal composites (dry season and rains), removes patches below a minimum size, turns the rest into orchard polygons with their area and hectares per municipality, and assesses accuracy with a stratified random sample labelled by eye, giving accuracy and citrus area with its 95 % interval (Olofsson et al. 2014). Until validated, the output is citrus candidates, not citrus; species are not told apart. Interface in Spanish and English. No extra Python dependencies.</p>",
   "creators": [
     {
       "name": "Ibarra Marinas, Daniel",
