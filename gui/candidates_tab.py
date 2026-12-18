@@ -1,6 +1,6 @@
 """Tab 4: citrus candidates. Evergreen classes of tab 3 inside the search
 zone, clumps smaller than the minimum size removed, polygons with their
-area, hectares per municipality and a button to follow them in CitriSat."""
+area and hectares per municipality."""
 
 import glob
 import os
@@ -9,11 +9,10 @@ import tempfile
 from qgis.core import (QgsApplication, QgsMapLayerProxyModel, QgsProject,
                        QgsRasterLayer, QgsVectorFileWriter, QgsVectorLayer)
 from qgis.gui import QgsFieldComboBox, QgsFileWidget, QgsMapLayerComboBox
-from qgis.PyQt.QtCore import QUrl
-from qgis.PyQt.QtGui import QColor, QDesktopServices
+from qgis.PyQt.QtGui import QColor
 from qgis.PyQt.QtWidgets import (QCheckBox, QDoubleSpinBox, QFormLayout,
                                  QGroupBox, QHBoxLayout, QLabel, QMessageBox,
-                                 QPushButton, QVBoxLayout, QWidget)
+                                 QVBoxLayout, QWidget)
 
 from ..core import classify, fruit
 from ..core.compat import qenum
@@ -23,7 +22,6 @@ from .translatable import Translatable
 from .ui import RunBar, Sections, go_to, hint, req_label
 from .zone_tab import zone_path
 
-CITRISAT_PAGE = "https://plugins.qgis.org/plugins/citrisat/"
 # evergreen classes of tab 3 that can count as citrus
 CLASS_CHOICES = (
     ("cn.cls.broad", (classify.EVERGREEN,), True),
@@ -113,13 +111,7 @@ class CandidatesTab(QWidget, Translatable):
         h = QHBoxLayout()
         self.lbl_sum = QLabel("")
         self.lbl_sum.setWordWrap(True)
-        self.btn_citrisat = QPushButton()
-        self._t(self.btn_citrisat.setText, "cn.citrisat")
-        self._t(self.btn_citrisat.setToolTip, "cn.citrisat.tip")
-        self.btn_citrisat.clicked.connect(lambda *_: self.open_citrisat())
-        self.btn_citrisat.setEnabled(False)
-        h.addWidget(self.lbl_sum, 2)
-        h.addWidget(self.btn_citrisat, 1)
+        h.addWidget(self.lbl_sum, 1)
         lay.addLayout(h)
         self.bar = RunBar(self, lay, "cn.run", self.run, self.cancel)
 
@@ -231,7 +223,6 @@ class CandidatesTab(QWidget, Translatable):
             self.bar.msg(tr("cn.csv", r["groups_csv"]))
         self.lbl_sum.setText(tr("cn.sum", num(r["ha"], 1), r["n"]))
         self._add_layers(r)
-        self.btn_citrisat.setEnabled(True)
 
     def _add_layers(self, r):
         prj = QgsProject.instance()
@@ -263,19 +254,3 @@ class CandidatesTab(QWidget, Translatable):
             prj.addMapLayer(lyr, False)
             grp.insertLayer(0, lyr)
             self.iface.setActiveLayer(lyr)
-
-    def open_citrisat(self):
-        """CitriSat follows the candidate polygons plot by plot (field
-        'id'). Opens it if it is installed; otherwise its page."""
-        try:
-            from qgis import utils
-            plug = utils.plugins.get("citrisat")
-        except Exception:
-            plug = None
-        if plug is None:
-            QMessageBox.information(self, fruit.name(),
-                                    tr("cn.nocitrisat"))
-            QDesktopServices.openUrl(QUrl(CITRISAT_PAGE))
-            return
-        QMessageBox.information(self, fruit.name(), tr("cn.citrisat.how"))
-        plug.run()

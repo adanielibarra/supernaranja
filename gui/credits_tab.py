@@ -126,9 +126,6 @@ class CreditsTab(QWidget, Translatable):
 <p class="role">%(by)s</p>
 %(authors)s
 <p>&nbsp;</p>
-<p class="role">%(based)s</p>
-<p class="film">CLAUDIA · CitriSat</p>
-<p>&nbsp;</p>
 <p class="role">%(other)s</p>
 <p>&nbsp;</p>
 %(catalog)s
@@ -140,7 +137,6 @@ class CreditsTab(QWidget, Translatable):
             "tagline": e(tr("cr.tagline")),
             "by": e(tr("cr.by")),
             "authors": authors,
-            "based": e(tr("cr.based")),
             "other": e(tr("cr.other")),
             "catalog": catalog.html_block(lang()),
             "page": catalog.USER_PAGE,

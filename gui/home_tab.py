@@ -31,8 +31,8 @@ HTML = {
     "es": """
 <h3>Qué hace</h3>
 <p>Busca la superficie de <b>cítricos</b> con Sentinel-2 dentro de una
-zona de cultivos permanentes, y deja los huertos como polígonos para
-seguirlos después con <b>CitriSat</b>. SuperNaranja y SuperLimón hacen
+zona de cultivos permanentes, y deja los huertos como polígonos con su
+superficie. SuperNaranja y SuperLimón hacen
 exactamente lo mismo: el mapa es de cítricos, <b>sin distinguir
 especie</b> (naranja, limón, toronja o mandarina).</p>
 
@@ -43,14 +43,13 @@ suelo), si quieres solo algunas clases, con un margen alrededor y, si
 quieres, recortada a unos municipios. Se guarda en la carpeta de trabajo y
 pasa sola a la pestaña 2.</li>
 <li><b>Imágenes</b>: composiciones de Sentinel-2 en secas y en lluvias
-(ventanas de Tamaulipas por defecto), como en CLAUDIA.</li>
+(ventanas de Tamaulipas por defecto).</li>
 <li><b>Perennes</b>: lo que está verde en las dos estaciones. Un huerto
 regado sigue verde en secas; el cultivo de temporal y buena parte del
 matorral, no.</li>
 <li><b>Candidatos</b>: lo perenne dentro de la zona, sin las manchas
 menores que el tamaño mínimo, convertido en polígonos con su superficie, y
-las hectáreas por municipio. El botón <i>Seguir en CitriSat</i> abre
-CitriSat para vigilar esos polígonos.</li>
+las hectáreas por municipio.</li>
 <li><b>Validación</b>: puntos al azar en los candidatos y en el resto de la
 zona. Se marcan a ojo sobre imagen de alta resolución (cítrico, otro frutal,
 cultivo anual, monte, otro o dudoso) y el plugin calcula cuánto acierta el
@@ -69,17 +68,16 @@ para ninguna zona.</li>
 </ul>
 
 <h3>Origen</h3>
-<p>Las pestañas 2 y 3 son las de <b>CLAUDIA</b>; el seguimiento por
-parcela es <b>CitriSat</b>. Facultad de Ingeniería y Ciencias, Universidad
-Autónoma de Tamaulipas.</p>
+<p>Facultad de Ingeniería y Ciencias, Universidad Autónoma de
+Tamaulipas.</p>
 <p>Datos: contiene datos modificados de Copernicus Sentinel [año de los
 datos], servidos por Earth Search (Element 84).</p>
 """,
     "en": """
 <h3>What it does</h3>
 <p>It maps the <b>citrus</b> area with Sentinel-2 inside a zone of
-permanent crops, and leaves the orchards as polygons to be followed later
-with <b>CitriSat</b>. SuperNaranja and SuperLimón do exactly the same: the
+permanent crops, and leaves the orchards as polygons with their area.
+SuperNaranja and SuperLimón do exactly the same: the
 map is of citrus, <b>without telling species apart</b> (orange, lemon,
 grapefruit or mandarin).</p>
 
@@ -90,14 +88,13 @@ only some classes if you wish, with a margin around it and, optionally,
 clipped to some municipalities. It is saved in the working folder and goes
 to tab 2 by itself.</li>
 <li><b>Images</b>: Sentinel-2 composites in the dry season and in the
-rains (Tamaulipas windows by default), as in CLAUDIA.</li>
+rains (Tamaulipas windows by default).</li>
 <li><b>Evergreen</b>: what is green in both seasons. An irrigated orchard
 stays green in the dry season; rain-fed crops and much of the scrub do
 not.</li>
 <li><b>Candidates</b>: the evergreen pixels inside the zone, without the
 clumps smaller than the minimum size, as polygons with their area, and the
-hectares per municipality. The <i>Follow in CitriSat</i> button opens
-CitriSat to monitor those polygons.</li>
+hectares per municipality.</li>
 <li><b>Validation</b>: random points in the candidates and in the rest of
 the zone. They are labelled by eye on high-resolution imagery (citrus,
 other fruit tree, annual crop, forest, other or unsure) and the plugin
@@ -118,8 +115,7 @@ area.</li>
 </ul>
 
 <h3>Origin</h3>
-<p>Tabs 2 and 3 are those of <b>CLAUDIA</b>; plot monitoring is
-<b>CitriSat</b>. Facultad de Ingeniería y Ciencias, Universidad Autónoma de
+<p>Facultad de Ingeniería y Ciencias, Universidad Autónoma de
 Tamaulipas.</p>
 <p>Data: contains modified Copernicus Sentinel data [year of the data],
 served by Earth Search (Element 84).</p>
