@@ -1,4 +1,4 @@
-"""Common 10 m grid for everything SuperNaranja writes (from CLAUDIA).
+"""Common 10 m grid for everything SuperNaranja writes.
 
 The grid is in the UTM zone of the centre of the area of interest, with
 its corners on multiples of 20 m (absolute coordinates). Sentinel-2 tiles

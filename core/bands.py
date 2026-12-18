@@ -1,4 +1,4 @@
-"""Sentinel-2 L2A band definitions used by CitriSat.
+"""Sentinel-2 L2A band definitions.
 
 Asset keys follow the stactools-sentinel2 convention used by Earth Search v1
 (red, nir, rededge1...). Upper-case band ids (B04...) and the eo:bands name

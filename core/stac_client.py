@@ -1,4 +1,4 @@
-"""Minimal STAC API client (taken from CitriSat) (search + pagination) with no external deps.
+"""Minimal STAC API client (search + pagination) with no external deps.
 
 The HTTP transport is injectable: inside QGIS we use QgsBlockingNetworkRequest
 (respects QGIS proxy settings); outside QGIS (tests) plain urllib.

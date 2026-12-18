@@ -1,4 +1,4 @@
-"""Minimal ES/EN translation table (no Qt Linguist), as in CitriSat.
+"""Minimal ES/EN translation table (no Qt Linguist).
 
 tr(key, *args) returns the text in the current language, formatted with
 args. Unknown keys are returned as they are, so a missing entry is visible
@@ -64,7 +64,6 @@ def save_lang(code):
 # key: (español, english)
 STRINGS = {
     # ---- window and tabs
-    "win.title": ("CLAUDIA", "CLAUDIA"),
     "tab.home": ("Inicio", "Home"),
     "tab.images": ("1 · Imágenes", "1 · Images"),
     "tab.evergreen": ("2 · Perennes", "2 · Evergreen"),
@@ -117,7 +116,7 @@ STRINGS = {
     "win.seca": ("Secas", "Dry season"),
     "win.lluvias": ("Lluvias", "Rains"),
 
-    # ---- sources (from CitriSat)
+    # ---- sources
     "coll.c1": ("Earth Search, Sentinel-2 L2A colección 1 (recomendada)",
                 "Earth Search, Sentinel-2 L2A collection 1 (recommended)"),
     "coll.old": ("Earth Search, Sentinel-2 L2A (antigua)",
@@ -531,7 +530,6 @@ STRINGS = {
     # ---- report
     "rp.title": ("Informe de arbolado", "Tree cover report"),
     "rp.date": ("Fecha: %s", "Date: %s"),
-    "rp.version": ("CLAUDIA %s", "CLAUDIA %s"),
     "rp.toc": ("Índice", "Contents"),
     "rp.s.summary": ("Resumen", "Summary"),
     "rp.s.area": ("Zona de trabajo", "Study area"),
@@ -696,13 +694,6 @@ STRINGS = {
                "Canopy height is from a single period (mostly 2018 to 2020) "
                "with a stated mean error around 2.8 m."),
     "rp.l.warn": ("Avisos de este cálculo", "Warnings of this run"),
-    "rp.cite": (
-        "Ibarra-Marinas, D., Fenollar-Rueda, A., Contreras Mata, S. L., "
-        "Nicolás Rodríguez, M. C. y Jaramillo Pérez, J. M. (2026). CLAUDIA "
-        "(versión %s) [complemento de QGIS].",
-        "Ibarra-Marinas, D., Fenollar-Rueda, A., Contreras Mata, S. L., "
-        "Nicolás Rodríguez, M. C. and Jaramillo Pérez, J. M. (2026). "
-        "CLAUDIA (version %s) [QGIS plugin]."),
     "rp.credits.data": (
         "Contiene datos modificados de Copernicus Sentinel, servidos por "
         "Earth Search (Element 84) y Microsoft Planetary Computer. Altura "
@@ -768,8 +759,7 @@ STRINGS = {
 
 
 # ------------------------------------------------------------ SuperNaranja
-# texts of the new tabs, and those of CLAUDIA that change (tab numbers:
-# here images are tab 2 and evergreen tab 3)
+# texts of the tabs (here images are tab 2 and evergreen tab 3)
 STRINGS.update({
     "win.subtitle": ("superficie de cítricos con Sentinel-2",
                      "citrus area with Sentinel-2"),
@@ -901,16 +891,6 @@ STRINGS.update({
                "Citrus candidates: %s ha in %d patches. Not validated."),
     "cn.layername": ("Candidatos a cítrico", "Citrus candidates"),
     "cn.rastername": ("Candidatos (ráster)", "Candidates (raster)"),
-    "cn.citrisat": ("Seguir en CitriSat", "Follow in CitriSat"),
-    "cn.citrisat.tip": ("Abre CitriSat para vigilar estos polígonos.",
-                        "Opens CitriSat to monitor these polygons."),
-    "cn.citrisat.how": (
-        "En CitriSat elige la capa «Candidatos a cítrico» como parcelas y el "
-        "campo «id» como identificador.",
-        "In CitriSat choose the «Citrus candidates» layer as plots and the "
-        "«id» field as identifier."),
-    "cn.nocitrisat": ("CitriSat no está instalado. Se abre su página.",
-                      "CitriSat is not installed. Opening its page."),
 
     # ---- tab 5 · validation
     "va.sec.sample": ("Muestra", "Sample"),
@@ -994,7 +974,6 @@ STRINGS.update({
     "cr.tagline": ("CÍTRICOS QUE SE VEN DESDE EL ESPACIO",
                    "CITRUS SEEN FROM SPACE"),
     "cr.by": ("UN PLUGIN DE", "A PLUGIN BY"),
-    "cr.based": ("A PARTIR DE", "BUILT ON"),
     "cr.footer.naranja": (
         "Ninguna naranja fue exprimida durante la creación del plugin.",
         "No orange was squeezed during the making of this plugin."),

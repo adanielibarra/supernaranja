@@ -1,4 +1,4 @@
-"""Network settings for the GDAL side of the download (from CitriSat).
+"""Network settings for the GDAL side of the download.
 
 The STAC search goes through the QGIS network stack, so it already uses the
 proxy configured in QGIS. The pixel reads go through GDAL (/vsicurl/,
