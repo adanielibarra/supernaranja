@@ -1,8 +1,8 @@
 [general]
 name=SuperNaranja y SuperLimón
 qgisMinimumVersion=3.28
-description=Citrus area with Sentinel-2: evergreen cover inside a permanent-crop zone, turned into orchard polygons with their area, validated with a stratified sample and handed to CitriSat for monitoring.
-about=Tab 1 Zone: the permanent-crop layer (optionally some classes), a margin around it and an optional clip to municipalities. Tab 2 Images and tab 3 Evergreen come from CLAUDIA: Sentinel-2 L2A composites of the dry season and the rains (Tamaulipas windows by default) and the evergreen rule (green in both seasons, optional canopy-water and bare-soil filters). Tab 4 Candidates: evergreen pixels inside the zone, patches smaller than a minimum size removed (GDAL sieve), polygons with their area, hectares per municipality, and a button that opens CitriSat to follow them. Tab 5 Validation: stratified random points to label by eye, then accuracy and citrus area with its 95 % interval (Olofsson et al. 2014). One click on the character swaps SuperNaranja and SuperLimón (name and colours); the analysis is the same: a map of citrus without telling species apart. Until validated the result is citrus candidates, not citrus. Interface in Spanish and English. No extra Python dependencies.
+description=Citrus area with Sentinel-2: evergreen cover inside a permanent-crop zone, turned into orchard polygons with their area and validated with a stratified sample.
+about=Tab 1 Zone: the permanent-crop layer (optionally some classes), a margin around it and an optional clip to municipalities. Tab 2 Images and tab 3 Evergreen: Sentinel-2 L2A composites of the dry season and the rains (Tamaulipas windows by default) and the evergreen rule (green in both seasons, optional canopy-water and bare-soil filters). Tab 4 Candidates: evergreen pixels inside the zone, patches smaller than a minimum size removed (GDAL sieve), polygons with their area and hectares per municipality. Tab 5 Validation: stratified random points to label by eye, then accuracy and citrus area with its 95 % interval (Olofsson et al. 2014). One click on the character swaps SuperNaranja and SuperLimón (name and colours); the analysis is the same: a map of citrus without telling species apart. Until validated the result is citrus candidates, not citrus. Interface in Spanish and English. No extra Python dependencies.
 version=0.1.0
 author=Daniel Ibarra Marinas, Alejandro Fenollar Rueda, Vicente Paul Saldivar Alonso, Alejandra Alemán Báez
 email=adaniel.ibarra@gmail.com
@@ -15,4 +15,4 @@ icon=icon.png
 homepage=https://github.com/adanielibarra/supernaranja
 repository=https://github.com/adanielibarra/supernaranja
 tracker=https://github.com/adanielibarra/supernaranja/issues
-changelog=0.1.0: first version. Tabs Home, 1 Zone, 2 Images, 3 Evergreen (from CLAUDIA 0.4.3), 4 Candidates, 5 Validation and Credits; SuperNaranja / SuperLimón switch.
+changelog=0.1.0: first version. Tabs Home, 1 Zone, 2 Images, 3 Evergreen, 4 Candidates, 5 Validation and Credits; SuperNaranja / SuperLimón switch.
